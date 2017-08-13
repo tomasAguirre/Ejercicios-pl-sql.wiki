@@ -3,6 +3,8 @@ La Base de Datos HR es uno de varios esquemas de prueba ya instalada que proporc
 HR =  human resources, es una base de datos que simula un pequeño departamento de recursos humanos el cual registra datos de los empleados así como la localización de su departamento y tiempo trabajando en la empresa.
 Este esquema esta compuesto por las tablas: regiones, países, localización, departamentos, trabajo, historial_trabajo y empleados.
 
+Por accesibilidad de esta base de datos y comodidad de los desarrolladores se usara esta base de datos para realizar los ejemplos básicos
+
 ![esquema-hr](http://orboan.com/wp-content/uploads/2013/09/hrtables.gif)
 
 
